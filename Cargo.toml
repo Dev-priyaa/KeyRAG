@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/kr-kernels",
+    "crates/kr-format",
+    "crates/kr-index",
+    "crates/kr-engine",
+    "crates/kr-models",
+    "crates/kr-ingest",
+    "crates/kr-capi",
+    "crates/kr-cli",
+]

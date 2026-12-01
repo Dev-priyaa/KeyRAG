@@ -1,0 +1,22 @@
+target/
+*.o
+*.so
+*.a
+*.krseg
+*.krm
+.env*
+
+bench/datasets/*
+!bench/datasets/.gitkeep
+bench/results/*
+!bench/results/.gitkeep
+!.gitkeep
+
+# Editor & OS junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
